@@ -1,39 +1,21 @@
-# KareKafa — Release Site
+# KareKafa
 
-Static privacy policy and support pages for the KareKafa iOS app.
+A Turkish crossword puzzle app for iOS. No accounts, no ads, and it works fully offline, with easy, medium and hard levels.
 
-## Files
+**Download:** [KareKafa on the App Store](https://apps.apple.com/tr/app/id6766309940)
+
+## About this repository
+
+This repository holds the app's public website: the landing page, privacy policy and support page. It is served with GitHub Pages at https://akdilali.github.io/karekafa-site/. The app itself is written in Swift; its source code is in a private repository.
 
 | File | Purpose |
 |---|---|
 | `index.html` | Landing page |
-| `privacy.html` | Privacy Policy (TR + EN summary) |
-| `support.html` | Support page + FAQ |
+| `privacy.html` | Privacy policy (Turkish, with an English summary) |
+| `support.html` | Support page and FAQ |
 | `styles.css` | Shared stylesheet |
 
-No JavaScript. No external dependencies. No tracking.
-
-## GitHub Pages Setup
-
-1. Push this folder to a GitHub repository (or use the `/docs` folder of the existing repo).
-2. Go to **Settings → Pages**.
-3. Under **Source**, select **Deploy from a branch**.
-4. Choose branch `main` (or `master`) and folder `/root` (or `/docs` if placed there).
-5. Click **Save**.
-6. GitHub assigns a URL: `https://<username>.github.io/<repo-name>/`
-
-Wait ~1 minute for the first deployment to complete.
-
-## App Store Connect URLs
-
-Once GitHub Pages is live, enter these URLs in App Store Connect under the app's listing:
-
-| Field | URL |
-|---|---|
-| **Privacy Policy URL** | `https://<username>.github.io/<repo-name>/privacy.html` |
-| **Support URL** | `https://<username>.github.io/<repo-name>/support.html` |
-
-Replace `<username>` and `<repo-name>` with actual values.
+The site is plain HTML and CSS: no JavaScript, no external dependencies, no tracking.
 
 ## Contact
 
